@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-11-28 11:53:58",
-  "dataAsOf": "2026-11-28",
+  "lastUpdated": "2026-11-29 12:03:15",
+  "dataAsOf": "2026-11-29",
   "stats": {
     "totalMembers": 722,
     "activeMembers": 696,
     "activeWindow": {
       "days": 30,
-      "since": "2026-10-29",
-      "latest": "2026-11-28",
+      "since": "2026-10-30",
+      "latest": "2026-11-29",
       "basis": "rio_activity",
       "label": "近 30 天活跃",
       "note": "本季有大秘境记录，或 Raider.IO 在窗口内更新过该角色",
@@ -466,8 +466,8 @@
         "realm": "阿尔萨斯",
         "class": "牧师",
         "spec": "暗影",
-        "achievement_points": 51800,
-        "average_item_level": 220.0,
+        "achievement_points": 51820,
+        "average_item_level": 228.0,
         "mythic_score": 0.0
       },
       {
@@ -1049,7 +1049,7 @@
         "name": "静茹",
         "realm": "祖达克",
         "class": "圣骑士",
-        "spec": "神圣",
+        "spec": "防护",
         "achievement_points": 24165,
         "average_item_level": 334.0,
         "mythic_score": 3233.9
@@ -1068,7 +1068,7 @@
       "region": "cn",
       "realm": "Arthas",
       "faction": "horde",
-      "profileUrl": "https://raider.io/guilds/cn/arthas/%E4%B8%80%E8%B5%B7"
+      "profileUrl": "https://raiderio.com/guilds/cn/arthas/%E4%B8%80%E8%B5%B7"
     },
     "generator": "tools/build_page_data_rio.py"
   }
