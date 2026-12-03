@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-01 21:11:11",
-  "dataAsOf": "2026-12-02",
+  "lastUpdated": "2026-12-03 02:24:46",
+  "dataAsOf": "2026-12-03",
   "stats": {
     "totalMembers": 722,
     "activeMembers": 696,
     "activeWindow": {
       "days": 30,
-      "since": "2026-11-01",
-      "latest": "2026-12-01",
+      "since": "2026-11-02",
+      "latest": "2026-12-02",
       "basis": "rio_activity",
       "label": "近 30 天活跃",
       "note": "本季有大秘境记录，或 Raider.IO 在窗口内更新过该角色",
@@ -476,7 +476,7 @@
         "realm": "阿尔萨斯",
         "class": "战士",
         "spec": "武器",
-        "achievement_points": 46390,
+        "achievement_points": 46410,
         "average_item_level": 326.0,
         "mythic_score": 0.0
       },
@@ -969,9 +969,9 @@
         "name": "圆溜溜儿丶",
         "realm": "国王之谷",
         "class": "萨满祭司",
-        "spec": "恢复",
+        "spec": "元素",
         "achievement_points": 26950,
-        "average_item_level": 335.0,
+        "average_item_level": 333.0,
         "mythic_score": 3485.2
       },
       {
