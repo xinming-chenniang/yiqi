@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-03 02:24:46",
-  "dataAsOf": "2026-12-03",
+  "lastUpdated": "2026-12-04 04:23:14",
+  "dataAsOf": "2026-12-04",
   "stats": {
     "totalMembers": 722,
     "activeMembers": 696,
     "activeWindow": {
       "days": 30,
-      "since": "2026-11-02",
-      "latest": "2026-12-02",
+      "since": "2026-11-04",
+      "latest": "2026-12-04",
       "basis": "rio_activity",
       "label": "近 30 天活跃",
       "note": "本季有大秘境记录，或 Raider.IO 在窗口内更新过该角色",
@@ -485,8 +485,8 @@
         "name": "情让人伤神",
         "realm": "燃烧之刃",
         "class": "圣骑士",
-        "spec": "神圣",
-        "achievement_points": 45340,
+        "spec": "防护",
+        "achievement_points": 45350,
         "average_item_level": 334.0,
         "mythic_score": 3782.3
       },
@@ -596,12 +596,22 @@
         "realm": "阿尔萨斯",
         "class": "圣骑士",
         "spec": "惩戒",
-        "achievement_points": 43095,
+        "achievement_points": 43105,
         "average_item_level": 335.0,
         "mythic_score": 2654.0
       },
       {
         "rank": 16,
+        "name": "居仔",
+        "realm": "阿尔萨斯",
+        "class": "猎人",
+        "spec": "野兽控制",
+        "achievement_points": 43105,
+        "average_item_level": 335.0,
+        "mythic_score": 2602.2
+      },
+      {
+        "rank": 17,
         "name": "反帝",
         "realm": "阿尔萨斯",
         "class": "战士",
@@ -609,16 +619,6 @@
         "achievement_points": 43095,
         "average_item_level": 283.0,
         "mythic_score": 0.0
-      },
-      {
-        "rank": 17,
-        "name": "居仔",
-        "realm": "阿尔萨斯",
-        "class": "猎人",
-        "spec": "野兽控制",
-        "achievement_points": 43095,
-        "average_item_level": 335.0,
-        "mythic_score": 2602.2
       },
       {
         "rank": 18,
@@ -879,8 +879,8 @@
         "name": "情让人伤神",
         "realm": "燃烧之刃",
         "class": "圣骑士",
-        "spec": "神圣",
-        "achievement_points": 45340,
+        "spec": "防护",
+        "achievement_points": 45350,
         "average_item_level": 334.0,
         "mythic_score": 3782.3
       },
@@ -920,8 +920,8 @@
         "realm": "阿尔萨斯",
         "class": "恶魔猎手",
         "spec": "浩劫",
-        "achievement_points": 37585,
-        "average_item_level": 323.0,
+        "achievement_points": 37625,
+        "average_item_level": 333.0,
         "mythic_score": 3599.8
       },
       {
@@ -1051,7 +1051,7 @@
         "class": "圣骑士",
         "spec": "防护",
         "achievement_points": 24165,
-        "average_item_level": 334.0,
+        "average_item_level": 335.0,
         "mythic_score": 3233.9
       }
     ]
