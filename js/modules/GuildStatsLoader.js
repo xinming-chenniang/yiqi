@@ -25,9 +25,19 @@ const STATS_DATA_URL = window.location.pathname.includes('/pages/')
   ? '../data/page_data.json'
   : 'data/page_data.json';
 
+const missingTextIds = new Set();
+
 function setText(id, value) {
   const element = byId(id);
-  if (element && value !== null && value !== undefined) {
+  if (!element) {
+    // 模板改过 id 而这里没跟：页面会静默留空。只报一次，不随每次刷新刷屏。
+    if (value !== null && value !== undefined && !missingTextIds.has(id)) {
+      missingTextIds.add(id);
+      console.error(`GuildStatsLoader: 页面缺少 #${id}，这项数据不会显示`);
+    }
+    return;
+  }
+  if (value !== null && value !== undefined) {
     element.textContent = value;
   }
 }

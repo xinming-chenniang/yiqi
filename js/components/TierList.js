@@ -93,8 +93,10 @@ export class TierList {
       let spec;
       try {
         spec = resolveSpec(id);
-      } catch (error) {
-        console.warn(`TierList: 跳过无法解析的专精 ${id}`);
+      } catch {
+        // 降级不中断渲染，但必须留痕：data.test.mjs 已保证生成数据里的 id 都在注册表里，
+        // 走到这里说明调用方绕过了生成器；静默跳过会让线上少一格而没有人报错。
+        console.error(`TierList: 无法解析的专精 ${id}，该格已跳过（检查 js/data/specs.js）`);
         return '';
       }
 

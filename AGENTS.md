@@ -13,8 +13,10 @@
    再干活 —— 2026-11-10 实测本地落后 12 个数据提交，直接在旧数据上改必然冲突。
 3. **`js/data/*-tier-list.js` 必须留在 `.prettierignore` 里**：格式由生成器决定，
    一旦被 prettier 重排，`--check` 会永远报差异。
-4. **新增专精要同时改三处**：`js/data/specs.js`（id + 图标）、`tools/wow_terms.py` 的 `SPEC_BY_EN`
-   （英文名 → id）、图标文件放 `img/specs/`。天梯里出现未登记专精时脚本**直接失败**
+4. **新增专精要改两处，核对交给测试**：`js/data/specs.js`（id + 图标）、`tools/wow_terms.py` 的
+   `SPEC_BY_EN`（英文名 → id）。`tests/js/spec-registry.test.mjs` 在 `npm run check` 时校验：
+   两张表**双向一一对应**、`/img/specs/` 图标文件在磁盘上、外部图标域名在 CSP `img-src` 白名单里 ——
+   漏了哪边都是 CI 红，不用靠记性。天梯里出现未登记专精时抓取脚本另外**直接失败**
    （宁可报警，不静默少一格）；只有新增档位（如 `A+`）才需要动 `js/components/TierList.js#TIER_ORDER`。
 5. **天梯抓取的实际路径是阅读器，不是直连**：wowhead 对数据中心出口 403（本机、香港、
    2026-11-09 的 GitHub runner 实测都 403），`auto` 会逐个退回 `r.jina.ai`。

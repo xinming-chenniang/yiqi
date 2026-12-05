@@ -68,6 +68,9 @@ SPEC_BY_EN: Dict[str, str] = {
     "Marksmanship Hunter": "hunter|射击",
     "Survival Hunter": "hunter|生存",
     "Assassination Rogue": "rogue|奇袭",
+    # 战斗贼（Combat）在正式服已移除（Legion 起由狂徒取代），但 specs.js 仍保留该 id，
+    # 且怀旧服 / 遗留 guide 页仍会出现这个写法。补映射，避免这类页面出现时整页解析失败。
+    "Combat Rogue": "rogue|战斗",
     "Outlaw Rogue": "rogue|狂徒",
     "Subtlety Rogue": "rogue|敏锐",
     "Discipline Priest": "priest|戒律",
