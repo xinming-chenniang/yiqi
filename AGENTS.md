@@ -39,6 +39,15 @@
    **同一天又加了一层**：单页正文被广告跳转顶掉（`Final URL` 是 `s.amazon-adsystem.com`）时，
    阅读器路径会换**英文版**再取一次（`guide_url_variants`，专精映射本来就按英文名走 `SPEC_BY_EN`）。
    别把这层当"多余请求"删掉 —— 它正是不让单页失败拖垮整批的解药。
+   **2026-12-04 实测：这层兜底也会整层失效，处置是补跑不是改码**。那天周四档的 `mplus-tank`
+   **中英文两版都被顶到同一个** `s.amazon-adsystem.com/iui3`（`*.failed.md` 里 `URL Source` 已是
+   英文版 ⇒ `guide_url_variants` 已用尽），脚本内 3 轮 × 外层 2 轮全败，按设计整批不写、退出 3；
+   同一批另 5 个页面全部正常，所以**这形态不是页面改版、也不是阅读器坏了**。
+   值班动作：`gh workflow run tier-list-refresh.yml` 手动 dispatch 补跑（12-05 补跑 1m3s 全绿，
+   6 个天梯 + 提交一次到位）。别急着动 `guide_url_variants` 加第三变体 —— 那要重开任务、打新 tag。
+   **同轮还实测到 schedule 会跨天延迟**：周四档（北京 17:23）那轮实际 12-04 06:58 UTC 才被放出，
+   **晚了 21.5 小时**。结项后仓库只剩 bot 提交，GitHub 对低活跃仓库的 schedule 延迟很可观 ——
+   **别把"周五多跑一轮"当成 cron 配错**，先对 `createdAt` 与 cron 的时区/星期。
 6. **`.cache/tier-lists/` 是离线重跑缓存，别删**：改解析逻辑用 `--offline` 复跑，不联网；
    旁边的 `*.failed.md` 是最近一次失败抓到的原文，CI 作业失败时会作为 artifact 上传。
 7. **CSP 白名单在 `netlify.toml`**：新增外部图片 / 脚本 / 字体域名要同时改对应 `*-src`，
