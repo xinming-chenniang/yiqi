@@ -3,7 +3,7 @@
  *
  * 专精图标与职业信息统一见 specs.js，此处只保留层级与元数据。
  * 来源: https://www.wowhead.com/cn/guide/classes/tier-lists/healer-rankings-raids
- * 更新: 2026/12/05
+ * 更新: 2026/12/07
  *
  * 由 tools/fetch_tier_lists.py 自动生成，请勿手改。
  */
@@ -11,8 +11,8 @@
 const healerTierList = {
   "title": "Healer Raid Rankings - Tier List for Midnight Season 2",
   "source": "Wowhead",
-  "lastUpdated": "2026/12/05",
-  "fetchedAt": "2026/12/05",
+  "lastUpdated": "2026/12/07",
+  "fetchedAt": "2026/12/07",
   "sourceUrl": "https://www.wowhead.com/cn/guide/classes/tier-lists/healer-rankings-raids",
   "tiers": {
     "S": {
