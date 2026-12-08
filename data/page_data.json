@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-07 13:34:11",
-  "dataAsOf": "2026-12-07",
+  "lastUpdated": "2026-12-08 14:35:23",
+  "dataAsOf": "2026-12-08",
   "stats": {
     "totalMembers": 722,
     "activeMembers": 696,
     "activeWindow": {
       "days": 30,
-      "since": "2026-11-07",
-      "latest": "2026-12-07",
+      "since": "2026-11-08",
+      "latest": "2026-12-08",
       "basis": "rio_activity",
       "label": "近 30 天活跃",
       "note": "本季有大秘境记录，或 Raider.IO 在窗口内更新过该角色",
@@ -440,11 +440,11 @@
     "genderDistribution": [
       {
         "name": "女",
-        "value": 388
+        "value": 387
       },
       {
         "name": "男",
-        "value": 334
+        "value": 335
       }
     ]
   },
@@ -482,6 +482,16 @@
       },
       {
         "rank": 4,
+        "name": "情让人伤神",
+        "realm": "燃烧之刃",
+        "class": "圣骑士",
+        "spec": "神圣",
+        "achievement_points": 45455,
+        "average_item_level": 334.0,
+        "mythic_score": 3869.3
+      },
+      {
+        "rank": 5,
         "name": "包啤过长是桃",
         "realm": "燃烧之刃",
         "class": "战士",
@@ -489,16 +499,6 @@
         "achievement_points": 45350,
         "average_item_level": 313.0,
         "mythic_score": 2652.7
-      },
-      {
-        "rank": 5,
-        "name": "情让人伤神",
-        "realm": "燃烧之刃",
-        "class": "圣骑士",
-        "spec": "神圣",
-        "achievement_points": 45350,
-        "average_item_level": 334.0,
-        "mythic_score": 3857.9
       },
       {
         "rank": 6,
@@ -612,6 +612,16 @@
       },
       {
         "rank": 17,
+        "name": "污丫",
+        "realm": "阿尔萨斯",
+        "class": "恶魔猎手",
+        "spec": "浩劫",
+        "achievement_points": 43105,
+        "average_item_level": 288.0,
+        "mythic_score": 0.0
+      },
+      {
+        "rank": 18,
         "name": "反帝",
         "realm": "阿尔萨斯",
         "class": "战士",
@@ -621,7 +631,7 @@
         "mythic_score": 0.0
       },
       {
-        "rank": 18,
+        "rank": 19,
         "name": "弑丫",
         "realm": "阿尔萨斯",
         "class": "潜行者",
@@ -631,23 +641,13 @@
         "mythic_score": 0.0
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "德丫",
         "realm": "死亡之翼",
         "class": "德鲁伊",
         "spec": "守护",
         "achievement_points": 43095,
         "average_item_level": 294.0,
-        "mythic_score": 0.0
-      },
-      {
-        "rank": 20,
-        "name": "污丫",
-        "realm": "阿尔萨斯",
-        "class": "恶魔猎手",
-        "spec": "浩劫",
-        "achievement_points": 43095,
-        "average_item_level": 288.0,
         "mythic_score": 0.0
       }
     ],
@@ -860,9 +860,9 @@
         "realm": "燃烧之刃",
         "class": "圣骑士",
         "spec": "神圣",
-        "achievement_points": 45350,
+        "achievement_points": 45455,
         "average_item_level": 334.0,
-        "mythic_score": 3857.9
+        "mythic_score": 3869.3
       },
       {
         "rank": 2,
@@ -880,7 +880,7 @@
         "realm": "阿尔萨斯",
         "class": "法师",
         "spec": "奥术",
-        "achievement_points": 24900,
+        "achievement_points": 24910,
         "average_item_level": 335.0,
         "mythic_score": 3817.9
       },
@@ -921,7 +921,7 @@
         "class": "恶魔猎手",
         "spec": "浩劫",
         "achievement_points": 37635,
-        "average_item_level": 333.0,
+        "average_item_level": 323.0,
         "mythic_score": 3599.8
       },
       {
