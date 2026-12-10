@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-09 16:51:51",
-  "dataAsOf": "2026-12-10",
+  "lastUpdated": "2026-12-10 18:19:45",
+  "dataAsOf": "2026-12-11",
   "stats": {
     "totalMembers": 722,
     "activeMembers": 696,
     "activeWindow": {
       "days": 30,
-      "since": "2026-11-09",
-      "latest": "2026-12-09",
+      "since": "2026-11-10",
+      "latest": "2026-12-10",
       "basis": "rio_activity",
       "label": "近 30 天活跃",
       "note": "本季有大秘境记录，或 Raider.IO 在窗口内更新过该角色",
