@@ -11,6 +11,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
@@ -338,6 +339,86 @@ class VariantFallbackTest(unittest.TestCase):
         self.assertNotIn("/cn/", ftl.guide_url_variants(GUIDE)[1])
         en_guide = ftl.Guide("en", "x", "x.js", "x", "https://www.wowhead.com/guide/x")
         self.assertEqual(ftl.guide_url_variants(en_guide), [en_guide.url])
+
+    def test_第二轮重试给阅读器地址补一次性查询串(self):
+        """同一个地址重复三次只是重复命中同一份缓存（2026-12-11）。"""
+
+        class Session:
+            def __init__(self):
+                self.calls = []
+
+            def get(self, url, timeout=None, headers=None):
+                self.calls.append(url)
+                return FakeResponse(200, NUMBERED_PAGE)
+
+        session = Session()
+        ftl.fetch_guide(session, GUIDE, "reader", 10, attempt=2)
+        self.assertIn("?v=", session.calls[0])
+
+    def test_第一轮不加查询串(self):
+        class Session:
+            def __init__(self):
+                self.calls = []
+
+            def get(self, url, timeout=None, headers=None):
+                self.calls.append(url)
+                return FakeResponse(200, NUMBERED_PAGE)
+
+        session = Session()
+        ftl.fetch_guide(session, GUIDE, "reader", 10)
+        self.assertNotIn("?v=", session.calls[0])
+
+
+class PartialFailureTest(unittest.TestCase):
+    """2026-12-11：单页失败不能作废整批数据（mplus-tank 一页坏了，5 份好数据跟着丢了一周）。"""
+
+    def _run(self, tmp: str, missing: list) -> int:
+        cache = Path(tmp) / "cache"
+        data = Path(tmp) / "data"
+        cache.mkdir()
+        data.mkdir()
+        for guide in ftl.GUIDES:
+            if guide.key in missing:
+                continue
+            (cache / f"{guide.key}.md").write_text(NUMBERED_PAGE, encoding="utf-8")
+        with mock.patch.object(ftl, "DATA_DIR", data):
+            return ftl.main(["--offline", "--cache-dir", str(cache)]), data, cache
+
+    def test_一页失败时其余照常写盘(self):
+        missing = [ftl.GUIDES[-1].key]
+        with tempfile.TemporaryDirectory() as tmp:
+            rc, data, cache = self._run(tmp, missing)
+            self.assertEqual(rc, 4, "部分失败要回 4，不能回 3")
+            written = sorted(path.name for path in data.glob("*.js"))
+            expected = sorted(g.out_file for g in ftl.GUIDES if g.key not in missing)
+            self.assertEqual(written, expected)
+            self.assertEqual(
+                (cache / "failed-keys.txt").read_text(encoding="utf-8").strip(),
+                missing[0],
+                "失败 key 要留给 CI 用 --only 重试",
+            )
+
+    def test_全部失败才回3(self):
+        missing = [guide.key for guide in ftl.GUIDES]
+        with tempfile.TemporaryDirectory() as tmp:
+            rc, data, _ = self._run(tmp, missing)
+            self.assertEqual(rc, 3)
+            self.assertEqual(list(data.glob("*.js")), [])
+
+    def test_没有失败时清掉旧的失败记录(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            cache = Path(tmp) / "cache"
+            data = Path(tmp) / "data"
+            cache.mkdir()
+            data.mkdir()
+            stale = cache / "failed-keys.txt"
+            stale.write_text("mplus-tank\n", encoding="utf-8")
+            for guide in ftl.GUIDES:
+                (cache / f"{guide.key}.md").write_text(NUMBERED_PAGE, encoding="utf-8")
+            with mock.patch.object(ftl, "DATA_DIR", data):
+                rc = ftl.main(["--offline", "--cache-dir", str(cache)])
+            self.assertEqual(rc, 0)
+            self.assertFalse(stale.exists(), "上一轮的失败记录不能留到本轮")
 
 
 if __name__ == "__main__":

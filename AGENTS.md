@@ -66,7 +66,7 @@
 pip install -r requirements.txt                       # 只有 requests
 npm run check                                         # = test:js + test:py + data:validate
 npm run lint
-python tools/fetch_tier_lists.py --offline --check    # 验解析、不联网；退出码 1 = 数据有差异
+python tools/fetch_tier_lists.py --offline --check    # 验解析、不联网；退出码 1 = 数据有差异，4 = 有页面没缓存
 ```
 
 `.github/workflows/ci.yml` 在 push / PR 时跑的就是上面这套。`actions/*` 统一钉在

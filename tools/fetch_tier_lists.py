@@ -26,6 +26,14 @@
 
     # 本机典型用法（直连 403，系统代理在国内可用）
     python tools/fetch_tier_lists.py --route reader --proxy http://127.0.0.1:15236
+
+退出码：
+    0  全部成功（--check 时表示无差异）
+    1  --check 发现有差异
+    2  specs.js 少登记专精
+    3  一个页面都没成功（环境级故障 / 页面全改版）
+    4  部分成功：成功的那几份已写盘，失败的页沿用上次数据，
+       失败 key 写进 .cache/tier-lists/failed-keys.txt 供 CI 只重试这几页
 """
 
 from __future__ import annotations
@@ -299,11 +307,17 @@ def guide_url_variants(guide: Guide) -> List[str]:
     return urls
 
 
-def fetch_guide(session: requests.Session, guide: Guide, route: str, timeout: int) -> str:
+def fetch_guide(
+    session: requests.Session, guide: Guide, route: str, timeout: int, attempt: int = 1
+) -> str:
     """按 route 取页面原文；reader 模式拿到的是 r.jina.ai 的 markdown。
 
     阅读器路径按 `guide_url_variants` 逐个试：正文被广告页顶掉时换一个语言版本再要一次，
     比「整批失败、等下一次定时任务」便宜得多（2026-11-26 加）。
+
+    第 2 轮起给阅读器地址补一次性查询串（`?v=<epoch>`）：缓存里存的是上次渲染结果，
+    包括那次被跟到 `s.amazon-adsystem.com` 的广告跳转页。同一个地址重复三次只是重复命中
+    同一份缓存，换查询串才有机会逼阅读器重新渲染（2026-12-11 加）。
     """
     if route in ("auto", "direct"):
         try:
@@ -316,8 +330,12 @@ def fetch_guide(session: requests.Session, guide: Guide, route: str, timeout: in
     for url in guide_url_variants(guide):
         if url != guide.url:
             LOG.warning("%s: 上一个地址没拿到正文（%s），改试 %s", guide.key, last_error, url)
+        reader_url = READER_PREFIX + url
+        if attempt > 1:
+            reader_url += ("&" if "?" in reader_url else "?") + f"v={int(time.time())}"
+            LOG.info("%s: 第 %d 轮，换用未被缓存的地址 %s", guide.key, attempt, reader_url)
         try:
-            text = http_get(session, READER_PREFIX + url, timeout, reader_headers())
+            text = http_get(session, reader_url, timeout, reader_headers())
             validate_reader_payload(text, guide)
             return text
         except FetchError as exc:  # BadPayloadError 也是 FetchError
@@ -530,24 +548,30 @@ def main(argv: Optional[List[str]] = None) -> int:
         return 2
 
     session = None if args.offline else build_session(args.proxy)
-    # 两段式：先把 6 个页面全抓全解析，全都通过才落盘 —— 一个页面抓坏就不写半套数据，
-    # 也免得 CI 里检查一遍、生成时再抓一遍（阅读器免费额度就那么多）。
+    # 两段式：先把 6 个页面全抓全解析，解析通过的收集起来，最后统一落盘。
+    # 不再「一个页面抓坏就整批不写」（2026-12-11 改）：mplus-tank 单页被阅读器带到广告页，
+    # 另外 5 个已经解析好的页面跟着作废，整周数据停更；现在失败只作废它自己。
     rendered = []  # [(guide, content, target, old)]
-    failed = 0
+    failed: List[tuple] = []  # [(guide, 失败原因)]
+    failed_keys_file = args.cache_dir / "failed-keys.txt"
 
     for guide in GUIDES:
         if args.only and guide.key != args.only:
             continue
         cache_file = args.cache_dir / f"{guide.key}.md"
         failed_file = args.cache_dir / f"{guide.key}.failed.md"
+        counter = {"attempt": 0}  # 每个页面自己的重试轮次，用来换取页地址（见 fetch_guide）
 
-        def fetch_text(guide: Guide = guide, cache_file: Path = cache_file) -> str:
+        def fetch_text(guide: Guide = guide, cache_file: Path = cache_file, counter=counter) -> str:
             if args.offline:
                 if not cache_file.exists():
                     raise FetchError(f"离线模式缺少缓存: {cache_file}")
                 return cache_file.read_text(encoding="utf-8")
             assert session is not None
-            text = fetch_guide(session, guide, args.route, args.timeout)
+            counter["attempt"] += 1
+            text = fetch_guide(
+                session, guide, args.route, args.timeout, attempt=counter["attempt"]
+            )
             time.sleep(1.5)  # 阅读器免费额度限速，顺序请求留点间隔
             return text
 
@@ -560,7 +584,7 @@ def main(argv: Optional[List[str]] = None) -> int:
             )
         except FetchError as exc:
             LOG.error("%s", exc)
-            failed += 1
+            failed.append((guide, str(exc)))
             continue
 
         # 解析通过才写缓存：坏页面不能顶掉可离线重跑的原文（它另存为 .failed.md）。
@@ -577,11 +601,14 @@ def main(argv: Optional[List[str]] = None) -> int:
         old = target.read_text(encoding="utf-8") if target.exists() else ""
         rendered.append((guide, render_js(guide, page), target, old))
 
-    if failed:
-        LOG.error("有 %d 个天梯没抓到，本次不写任何文件（原文见 .cache/tier-lists/*.failed.md）", failed)
-        return 3
+    total = len(rendered) + len(failed)
     if not rendered:
-        LOG.error("没有任何数据生成")
+        failed_keys_file.write_text(
+            "".join(f"{guide.key}\n" for guide, _ in failed), encoding="utf-8"
+        )
+        LOG.error(
+            "没有任何数据生成：%d 个天梯全部失败（原文见 .cache/tier-lists/*.failed.md）", total
+        )
         return 3
 
     exit_code = 0
@@ -596,6 +623,21 @@ def main(argv: Optional[List[str]] = None) -> int:
             LOG.info("  %s: 已更新", guide.out_file)
         else:
             LOG.info("  %s: 无变化", guide.out_file)
+
+    if failed:
+        keys = [guide.key for guide, _ in failed]
+        failed_keys_file.write_text("".join(f"{key}\n" for key in keys), encoding="utf-8")
+        LOG.warning(
+            "PARTIAL_FAILED %d/%d（%s）：这几页沿用上次数据，其余 %d 份按本次结果处理；"
+            "CI 只需用 --only 重试上面这几个 key",
+            len(failed),
+            total,
+            ", ".join(keys),
+            len(rendered),
+        )
+        return 4
+    if failed_keys_file.exists():
+        failed_keys_file.unlink()
     return exit_code
 
 

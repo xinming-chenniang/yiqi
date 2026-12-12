@@ -64,6 +64,9 @@ python tools/fetch_tier_lists.py              # 抓取 Wowhead 职业天梯，�
 python tools/fetch_tier_lists.py --check      # 只比对差异（CI / 定时任务用）
 ```
 
+天梯抓取按页独立成败：单页失败只沿用该页旧数据，其余页照常更新（退出码 `4`；
+一个页面都没成功才是 `3`），失败页的 key 写在 `.cache/tier-lists/failed-keys.txt`。
+
 成员统计走 Raider.IO（公开接口，无需登录）。旧的英雄榜链路（`tools/build_page_data.py` + SQLite）
 保留着，但英雄榜现在要求战网登录，CI 里跑不了——口径差异见
 [`docs/DATA_PIPELINE.md`](docs/DATA_PIPELINE.md#4-统计口径)。
@@ -163,7 +166,7 @@ npm run format:check  # Prettier 检查
 | 环节 | 位置 | 频率 | 失败会怎样 |
 |---|---|---|---|
 | 成员数据刷新 | `.github/workflows/guild-stats-refresh.yml` | 每日 03:17 UTC（北京 11:17） | Actions 变红；页面数据停在上一版 |
-| 天梯数据刷新 | `.github/workflows/tier-list-refresh.yml` | **周一 + 周四** 各一次（北京 09:23 / 17:23，内含两轮整批重试） | Actions 变红 + 上传 `tier-list-pages` artifact；天梯停在上一版，等下一轮兜底 |
+| 天梯数据刷新 | `.github/workflows/tier-list-refresh.yml` | **周一 + 周四** 各一次（北京 09:23 / 17:23） | 单页失败：该页停在上一版、其余照常提交，job summary 里点名 + `::warning::`（作业仍绿）；一个页面都没成功：Actions 变红 + 上传 `tier-list-pages` artifact |
 | 构建与发布 | Netlify 站点 `yiqi-guild`（`https://yiqi-guild.netlify.app`） | 每次 `main` 有新提交 | Netlify 侧构建失败，需看 Netlify 面板 |
 | README 提到的孤儿站 | Netlify 站点 `yiqitest`（2025-03 测试遗留） | — | 与本项目无关，可删 |
 
@@ -181,5 +184,10 @@ npm run format:check  # Prettier 检查
 > **11-26 结项当天手动 dispatch 又暴露一种**：`mplus-tank` 的 `/cn/` 页被阅读器跟到
 > `s.amazon-adsystem.com` 广告追踪页（正文只有一行 1x1 像素），脚本内 3 轮 × 外层 2 轮全失败，
 > 整批不写 → 已加"换英文版再取一次"的兜底（`guide_url_variants`）。
+> **12-04、12-11 两轮又是同一页同一原因**，换英文版也没绕过去 → 12-12 改成按页独立成败
+> （单页失败不再作废整批）、第 2 轮起给阅读器地址补 `?v=<epoch>` 打断缓存，CI 只用
+> `--only <key>` 定点重试失败页。看到 `::warning::天梯部分失败` 就先看 artifact 里那页的
+> `*.failed.md`：`Final URL` 还在站外就是同一页的老毛病，等它自己恢复或换地址；补跑命令
+> `python tools/fetch_tier_lists.py --only mplus-tank`。
 > 看到红先手动 `workflow_dispatch` 补跑一次；补跑仍红时按下面三处定位。
 

@@ -3,6 +3,8 @@ name: 天梯数据刷新
 # 定期从 Wowhead guide 抓取职业天梯，有变化就提交到 main。
 # 取页方式见 tools/fetch_tier_lists.py 顶部说明：2026-11-09 的定时任务里 runner 直连也被
 # CloudFront 403 挡住，auto 逐个退回 r.jina.ai 阅读器；阅读器偶尔回没渲染完的空壳页，脚本内部会重试。
+# 2026-12-12 起按页独立成败：单页抓不到只沿用该页旧数据，其余页照常提交，
+# 失败的 key 由第二步用 --only 定点重试（拿 4 时作业仍是绿的，warning + job summary 点名）。
 #
 # 为什么一周跑两次（2026-11-26 结项时加）：结项后无人值守，「周一跑一次失败 = 天梯落后一整周」。
 # 加一个周四的兜底轮次，失败窗口从 7 天缩到 3~4 天；数据没变化时第二次不会产生空提交。
@@ -31,24 +33,59 @@ jobs:
       - name: 安装依赖
         run: pip install -r requirements.txt
 
-      # 脚本先抓全 6 个页面、全部解析成功才写文件：失败退出码 3，不写半套数据。
-      # 以前是先 --check 再生成，同一批页面要抓两遍，阅读器额度翻倍。
-      # 外层再包两轮整批重试：脚本内的重试管「单页解析失败」，这层管「整批失败 / runner 冷启动抖动」。
+      # 抓取策略（2026-12-12 改）：解析通过的页面立刻写盘，单页失败不再作废整批。
+      #   rc=0 全部成功 / rc=4 部分失败 / rc=3 整批失败（环境级故障）/ 其它非 0 直接失败。
+      # 部分失败时只用 `--only <key>` 重试失败的那几页 —— 别把已经拿到手的 5 页再抓一遍，
+      # 阅读器额度就那么多；整批重试只留给 rc=3（那种情况多半是 runner/网络抖动）。
       - name: 抓取并生成
         env:
           # 2026-11-23：runner 的出口 IP 被 jina 判成 bad IP reputation，匿名请求直接 401；
           # 带 key 的请求走授权额度。secret 没配时退回匿名（家里跑不需要 key）。
           JINA_API_KEY: ${{ secrets.JINA_API_KEY }}
         run: |
-          for attempt in 1 2; do
-            if python tools/fetch_tier_lists.py; then
-              exit 0
-            fi
-            echo "第 ${attempt}/2 轮整批失败，90 秒后整体重试" >&2
+          set +e -u
+          python tools/fetch_tier_lists.py
+          rc=$?
+          if [ "$rc" -eq 3 ]; then
+            echo "整批失败，90 秒后整体重试一次" >&2
             sleep 90
+            python tools/fetch_tier_lists.py
+            rc=$?
+          fi
+          if [ "$rc" -eq 3 ]; then
+            echo "两轮整批都失败，本次不写任何文件（原文见 .cache/tier-lists/*.failed.md）" >&2
+            exit 3
+          fi
+          if [ "$rc" -ne 0 ] && [ "$rc" -ne 4 ]; then
+            exit "$rc"
+          fi
+
+          # 部分失败：按 failed-keys.txt 逐页重试，最多 3 轮（每页内部还有 3 轮换地址重试）。
+          for round in 1 2 3; do
+            [ "$rc" -ne 4 ] && break
+            keys=$(tr -d '\r' < .cache/tier-lists/failed-keys.txt 2>/dev/null)
+            [ -z "$keys" ] && break
+            echo "第 ${round}/3 轮重试失败页：$keys"
+            rc=0
+            for key in $keys; do
+              python tools/fetch_tier_lists.py --only "$key" || rc=4
+            done
+            [ "$rc" -eq 4 ] && sleep 15
           done
-          echo "两轮整批都失败，本次不写任何文件（原文见 .cache/tier-lists/*.failed.md）" >&2
-          exit 3
+
+          if [ "$rc" -eq 4 ]; then
+            keys=$(tr -d '\r' < .cache/tier-lists/failed-keys.txt 2>/dev/null)
+            printf '%s\n' "$keys" > .cache/tier-lists/still-failed.txt
+            echo "::warning::天梯部分失败，失败页沿用上次数据：$keys"
+            {
+              echo '### 天梯抓取部分失败'
+              echo ''
+              echo '以下页面本轮没抓到，沿用上次数据（原文见 artifact `tier-list-pages` 里的 `*.failed.md`）：'
+              echo ''
+              for key in $keys; do echo "- \`$key\`"; done
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
+          exit 0
 
       # 新专精没登记时脚本会直接失败，这里再让测试兜一层：
       # 天梯里的每个专精 id 都必须能在 specs.js 解析出来。
@@ -68,8 +105,9 @@ jobs:
           git push
 
       # 「解析出 0 个专精」要能看出是页面改版还是根本没抓到正文，失败时把原文留一份。
+      # 部分失败时作业是绿的（数据照常提交），所以这里用 always() 而不是 failure()。
       - name: 失败时上传抓到的原文
-        if: failure()
+        if: always()
         uses: actions/upload-artifact@v6
         with:
           name: tier-list-pages
