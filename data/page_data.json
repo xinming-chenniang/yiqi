@@ -1,21 +1,21 @@
 {
-  "lastUpdated": "2026-12-12 18:22:30",
-  "dataAsOf": "2026-12-13",
+  "lastUpdated": "2026-12-13 17:51:03",
+  "dataAsOf": "2026-12-14",
   "stats": {
-    "totalMembers": 722,
-    "activeMembers": 696,
+    "totalMembers": 721,
+    "activeMembers": 695,
     "activeWindow": {
       "days": 30,
-      "since": "2026-11-12",
-      "latest": "2026-12-12",
+      "since": "2026-11-13",
+      "latest": "2026-12-13",
       "basis": "rio_activity",
       "label": "近 30 天活跃",
       "note": "本季有大秘境记录，或 Raider.IO 在窗口内更新过该角色",
-      "mplusActive": 81
+      "mplusActive": 80
     },
     "dataCompleteness": {
-      "total": 722,
-      "complete": 701,
+      "total": 721,
+      "complete": 700,
       "incomplete": 21,
       "percentage": 97.1
     }
@@ -36,7 +36,7 @@
       },
       {
         "name": "战士",
-        "value": 71
+        "value": 70
       },
       {
         "name": "德鲁伊",
@@ -78,7 +78,7 @@
     "factionDistribution": [
       {
         "name": "Horde",
-        "value": 583
+        "value": 582
       },
       {
         "name": "Alliance",
@@ -96,7 +96,7 @@
       },
       {
         "name": "兽人",
-        "value": 50
+        "value": 49
       },
       {
         "name": "玛格汉兽人",
@@ -214,7 +214,7 @@
       },
       {
         "name": "燃烧之刃",
-        "value": 17
+        "value": 16
       },
       {
         "name": "国王之谷",
@@ -444,7 +444,7 @@
       },
       {
         "name": "男",
-        "value": 335
+        "value": 334
       }
     ]
   },
@@ -476,32 +476,22 @@
         "realm": "阿尔萨斯",
         "class": "战士",
         "spec": "武器",
-        "achievement_points": 46470,
+        "achievement_points": 46480,
         "average_item_level": 326.0,
         "mythic_score": 0.0
       },
       {
         "rank": 4,
-        "name": "包啤过长是桃",
-        "realm": "燃烧之刃",
-        "class": "战士",
-        "spec": "武器",
-        "achievement_points": 45495,
-        "average_item_level": 313.0,
-        "mythic_score": 2652.7
-      },
-      {
-        "rank": 5,
         "name": "情让人伤神",
         "realm": "燃烧之刃",
         "class": "圣骑士",
         "spec": "神圣",
         "achievement_points": 45495,
         "average_item_level": 334.0,
-        "mythic_score": 3898.7
+        "mythic_score": 3927.8
       },
       {
-        "rank": 6,
+        "rank": 5,
         "name": "姬博应",
         "realm": "踏梦者",
         "class": "萨满祭司",
@@ -511,7 +501,7 @@
         "mythic_score": 2910.5
       },
       {
-        "rank": 7,
+        "rank": 6,
         "name": "小赵",
         "realm": "血色十字军",
         "class": "唤魔师",
@@ -521,7 +511,7 @@
         "mythic_score": 0.0
       },
       {
-        "rank": 8,
+        "rank": 7,
         "name": "寄八只羊",
         "realm": "阿莱克斯塔萨",
         "class": "术士",
@@ -531,7 +521,7 @@
         "mythic_score": 3451.9
       },
       {
-        "rank": 9,
+        "rank": 8,
         "name": "Xiangrinideb",
         "realm": "血色十字军",
         "class": "德鲁伊",
@@ -541,7 +531,7 @@
         "mythic_score": 0.0
       },
       {
-        "rank": 10,
+        "rank": 9,
         "name": "寄八只羊",
         "realm": "死亡之翼",
         "class": "死亡骑士",
@@ -551,7 +541,7 @@
         "mythic_score": 0.0
       },
       {
-        "rank": 11,
+        "rank": 10,
         "name": "情爱里无智者",
         "realm": "死亡之翼",
         "class": "猎人",
@@ -561,7 +551,7 @@
         "mythic_score": 0.0
       },
       {
-        "rank": 12,
+        "rank": 11,
         "name": "粉红色小学",
         "realm": "瓦里安",
         "class": "牧师",
@@ -571,7 +561,7 @@
         "mythic_score": 0.0
       },
       {
-        "rank": 13,
+        "rank": 12,
         "name": "樱道流税",
         "realm": "血色十字军",
         "class": "德鲁伊",
@@ -581,17 +571,17 @@
         "mythic_score": 0.0
       },
       {
-        "rank": 14,
+        "rank": 13,
         "name": "Ruling",
         "realm": "阿尔萨斯",
         "class": "圣骑士",
-        "spec": "神圣",
+        "spec": "惩戒",
         "achievement_points": 43680,
-        "average_item_level": 333.0,
+        "average_item_level": 335.0,
         "mythic_score": 3011.8
       },
       {
-        "rank": 15,
+        "rank": 14,
         "name": "丧彪小公举",
         "realm": "阿尔萨斯",
         "class": "圣骑士",
@@ -601,7 +591,7 @@
         "mythic_score": 2654.0
       },
       {
-        "rank": 16,
+        "rank": 15,
         "name": "反帝",
         "realm": "阿尔萨斯",
         "class": "战士",
@@ -611,7 +601,7 @@
         "mythic_score": 0.0
       },
       {
-        "rank": 17,
+        "rank": 16,
         "name": "居仔",
         "realm": "阿尔萨斯",
         "class": "猎人",
@@ -621,7 +611,7 @@
         "mythic_score": 2602.2
       },
       {
-        "rank": 18,
+        "rank": 17,
         "name": "弑丫",
         "realm": "阿尔萨斯",
         "class": "潜行者",
@@ -631,7 +621,7 @@
         "mythic_score": 0.0
       },
       {
-        "rank": 19,
+        "rank": 18,
         "name": "德丫",
         "realm": "死亡之翼",
         "class": "德鲁伊",
@@ -641,13 +631,23 @@
         "mythic_score": 0.0
       },
       {
-        "rank": 20,
+        "rank": 19,
         "name": "污丫",
         "realm": "阿尔萨斯",
         "class": "恶魔猎手",
         "spec": "浩劫",
         "achievement_points": 43105,
         "average_item_level": 288.0,
+        "mythic_score": 0.0
+      },
+      {
+        "rank": 20,
+        "name": "燒丫",
+        "realm": "阿尔萨斯",
+        "class": "术士",
+        "spec": "毁灭",
+        "achievement_points": 43105,
+        "average_item_level": 287.0,
         "mythic_score": 0.0
       }
     ],
@@ -862,7 +862,7 @@
         "spec": "神圣",
         "achievement_points": 45495,
         "average_item_level": 334.0,
-        "mythic_score": 3898.7
+        "mythic_score": 3927.8
       },
       {
         "rank": 2,
@@ -936,6 +936,16 @@
       },
       {
         "rank": 9,
+        "name": "圆溜溜儿丶",
+        "realm": "国王之谷",
+        "class": "萨满祭司",
+        "spec": "恢复",
+        "achievement_points": 26950,
+        "average_item_level": 336.0,
+        "mythic_score": 3566.3
+      },
+      {
+        "rank": 10,
         "name": "大灬不丶点",
         "realm": "斯克提斯",
         "class": "圣骑士",
@@ -945,7 +955,7 @@
         "mythic_score": 3518.5
       },
       {
-        "rank": 10,
+        "rank": 11,
         "name": "Pigeonc",
         "realm": "阿尔萨斯",
         "class": "潜行者",
@@ -953,16 +963,6 @@
         "achievement_points": 33825,
         "average_item_level": 333.0,
         "mythic_score": 3513.1
-      },
-      {
-        "rank": 11,
-        "name": "圆溜溜儿丶",
-        "realm": "国王之谷",
-        "class": "萨满祭司",
-        "spec": "恢复",
-        "achievement_points": 26950,
-        "average_item_level": 336.0,
-        "mythic_score": 3511.4
       },
       {
         "rank": 12,
@@ -1058,10 +1058,10 @@
   },
   "meta": {
     "source": "raider.io",
-    "sourceRows": 722,
-    "uniqueCharacters": 722,
+    "sourceRows": 721,
+    "uniqueCharacters": 721,
     "duplicatesRemoved": 0,
-    "enriched": 722,
+    "enriched": 721,
     "guild": {
       "name": "一起",
       "displayName": null,
