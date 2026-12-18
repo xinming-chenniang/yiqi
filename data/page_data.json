@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-17 09:57:54",
-  "dataAsOf": "2026-12-17",
+  "lastUpdated": "2026-12-18 09:44:39",
+  "dataAsOf": "2026-12-18",
   "stats": {
     "totalMembers": 721,
     "activeMembers": 693,
@@ -476,7 +476,7 @@
         "realm": "阿尔萨斯",
         "class": "战士",
         "spec": "武器",
-        "achievement_points": 46545,
+        "achievement_points": 46635,
         "average_item_level": 326.0,
         "mythic_score": 0.0
       },
@@ -497,7 +497,7 @@
         "class": "死亡骑士",
         "spec": "邪恶",
         "achievement_points": 45495,
-        "average_item_level": 285.0,
+        "average_item_level": 287.0,
         "mythic_score": 349.3
       },
       {
@@ -508,7 +508,7 @@
         "spec": "神圣",
         "achievement_points": 45495,
         "average_item_level": 334.0,
-        "mythic_score": 3956.3
+        "mythic_score": 3982.8
       },
       {
         "rank": 7,
@@ -576,7 +576,7 @@
         "realm": "阿尔萨斯",
         "class": "圣骑士",
         "spec": "惩戒",
-        "achievement_points": 43680,
+        "achievement_points": 43690,
         "average_item_level": 335.0,
         "mythic_score": 3011.8
       },
@@ -602,6 +602,16 @@
       },
       {
         "rank": 16,
+        "name": "德丫",
+        "realm": "死亡之翼",
+        "class": "德鲁伊",
+        "spec": "守护",
+        "achievement_points": 43150,
+        "average_item_level": 295.0,
+        "mythic_score": 0.0
+      },
+      {
+        "rank": 17,
         "name": "反帝",
         "realm": "阿尔萨斯",
         "class": "战士",
@@ -611,23 +621,13 @@
         "mythic_score": 0.0
       },
       {
-        "rank": 17,
+        "rank": 18,
         "name": "弑丫",
         "realm": "阿尔萨斯",
         "class": "潜行者",
         "spec": "狂徒",
         "achievement_points": 43120,
         "average_item_level": 276.0,
-        "mythic_score": 0.0
-      },
-      {
-        "rank": 18,
-        "name": "德丫",
-        "realm": "死亡之翼",
-        "class": "德鲁伊",
-        "spec": "守护",
-        "achievement_points": 43120,
-        "average_item_level": 295.0,
         "mythic_score": 0.0
       },
       {
@@ -862,7 +862,7 @@
         "spec": "神圣",
         "achievement_points": 45495,
         "average_item_level": 334.0,
-        "mythic_score": 3956.3
+        "mythic_score": 3982.8
       },
       {
         "rank": 2,
@@ -920,7 +920,7 @@
         "realm": "阿尔萨斯",
         "class": "恶魔猎手",
         "spec": "浩劫",
-        "achievement_points": 37660,
+        "achievement_points": 37670,
         "average_item_level": 313.0,
         "mythic_score": 3599.8
       },
