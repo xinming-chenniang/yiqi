@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-18 09:44:39",
-  "dataAsOf": "2026-12-18",
+  "lastUpdated": "2026-12-19 09:19:43",
+  "dataAsOf": "2026-12-19",
   "stats": {
     "totalMembers": 721,
     "activeMembers": 693,
     "activeWindow": {
       "days": 30,
-      "since": "2026-11-17",
-      "latest": "2026-12-17",
+      "since": "2026-11-19",
+      "latest": "2026-12-19",
       "basis": "rio_activity",
       "label": "近 30 天活跃",
       "note": "本季有大秘境记录，或 Raider.IO 在窗口内更新过该角色",
@@ -507,7 +507,7 @@
         "class": "圣骑士",
         "spec": "神圣",
         "achievement_points": 45495,
-        "average_item_level": 334.0,
+        "average_item_level": 335.0,
         "mythic_score": 3982.8
       },
       {
@@ -861,7 +861,7 @@
         "class": "圣骑士",
         "spec": "神圣",
         "achievement_points": 45495,
-        "average_item_level": 334.0,
+        "average_item_level": 335.0,
         "mythic_score": 3982.8
       },
       {
