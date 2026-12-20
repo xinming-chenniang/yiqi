@@ -1,21 +1,21 @@
 {
-  "lastUpdated": "2026-12-19 09:19:43",
-  "dataAsOf": "2026-12-19",
+  "lastUpdated": "2026-12-20 09:30:27",
+  "dataAsOf": "2026-12-20",
   "stats": {
-    "totalMembers": 721,
-    "activeMembers": 693,
+    "totalMembers": 720,
+    "activeMembers": 691,
     "activeWindow": {
       "days": 30,
-      "since": "2026-11-19",
-      "latest": "2026-12-19",
+      "since": "2026-11-20",
+      "latest": "2026-12-20",
       "basis": "rio_activity",
       "label": "近 30 天活跃",
       "note": "本季有大秘境记录，或 Raider.IO 在窗口内更新过该角色",
       "mplusActive": 81
     },
     "dataCompleteness": {
-      "total": 721,
-      "complete": 700,
+      "total": 720,
+      "complete": 699,
       "incomplete": 21,
       "percentage": 97.1
     }
@@ -24,7 +24,7 @@
     "classDistribution": [
       {
         "name": "圣骑士",
-        "value": 99
+        "value": 98
       },
       {
         "name": "猎人",
@@ -78,7 +78,7 @@
     "factionDistribution": [
       {
         "name": "Horde",
-        "value": 582
+        "value": 581
       },
       {
         "name": "Alliance",
@@ -88,7 +88,7 @@
     "raceDistribution": [
       {
         "name": "血精灵",
-        "value": 212
+        "value": 211
       },
       {
         "name": "牛头人",
@@ -373,10 +373,6 @@
         "value": 1
       },
       {
-        "name": "戈提克",
-        "value": 1
-      },
-      {
         "name": "月神殿",
         "value": 1
       },
@@ -444,7 +440,7 @@
       },
       {
         "name": "男",
-        "value": 334
+        "value": 333
       }
     ]
   },
@@ -476,12 +472,22 @@
         "realm": "阿尔萨斯",
         "class": "战士",
         "spec": "武器",
-        "achievement_points": 46635,
+        "achievement_points": 46645,
         "average_item_level": 326.0,
         "mythic_score": 0.0
       },
       {
         "rank": 4,
+        "name": "情让人伤神",
+        "realm": "燃烧之刃",
+        "class": "圣骑士",
+        "spec": "神圣",
+        "achievement_points": 45505,
+        "average_item_level": 335.0,
+        "mythic_score": 4010.3
+      },
+      {
+        "rank": 5,
         "name": "姬博应",
         "realm": "踏梦者",
         "class": "萨满祭司",
@@ -491,7 +497,7 @@
         "mythic_score": 2910.5
       },
       {
-        "rank": 5,
+        "rank": 6,
         "name": "寄八只羊",
         "realm": "死亡之翼",
         "class": "死亡骑士",
@@ -499,16 +505,6 @@
         "achievement_points": 45495,
         "average_item_level": 287.0,
         "mythic_score": 349.3
-      },
-      {
-        "rank": 6,
-        "name": "情让人伤神",
-        "realm": "燃烧之刃",
-        "class": "圣骑士",
-        "spec": "神圣",
-        "achievement_points": 45495,
-        "average_item_level": 335.0,
-        "mythic_score": 3982.8
       },
       {
         "rank": 7,
@@ -592,6 +588,16 @@
       },
       {
         "rank": 15,
+        "name": "反帝",
+        "realm": "阿尔萨斯",
+        "class": "战士",
+        "spec": "狂怒",
+        "achievement_points": 43150,
+        "average_item_level": 283.0,
+        "mythic_score": 0.0
+      },
+      {
+        "rank": 16,
         "name": "居仔",
         "realm": "阿尔萨斯",
         "class": "猎人",
@@ -601,7 +607,17 @@
         "mythic_score": 2602.2
       },
       {
-        "rank": 16,
+        "rank": 17,
+        "name": "弑丫",
+        "realm": "阿尔萨斯",
+        "class": "潜行者",
+        "spec": "狂徒",
+        "achievement_points": 43150,
+        "average_item_level": 276.0,
+        "mythic_score": 0.0
+      },
+      {
+        "rank": 18,
         "name": "德丫",
         "realm": "死亡之翼",
         "class": "德鲁伊",
@@ -611,32 +627,12 @@
         "mythic_score": 0.0
       },
       {
-        "rank": 17,
-        "name": "反帝",
-        "realm": "阿尔萨斯",
-        "class": "战士",
-        "spec": "狂怒",
-        "achievement_points": 43120,
-        "average_item_level": 283.0,
-        "mythic_score": 0.0
-      },
-      {
-        "rank": 18,
-        "name": "弑丫",
-        "realm": "阿尔萨斯",
-        "class": "潜行者",
-        "spec": "狂徒",
-        "achievement_points": 43120,
-        "average_item_level": 276.0,
-        "mythic_score": 0.0
-      },
-      {
         "rank": 19,
         "name": "污丫",
         "realm": "阿尔萨斯",
         "class": "恶魔猎手",
         "spec": "浩劫",
-        "achievement_points": 43120,
+        "achievement_points": 43150,
         "average_item_level": 288.0,
         "mythic_score": 0.0
       },
@@ -646,7 +642,7 @@
         "realm": "阿尔萨斯",
         "class": "术士",
         "spec": "毁灭",
-        "achievement_points": 43120,
+        "achievement_points": 43150,
         "average_item_level": 287.0,
         "mythic_score": 0.0
       }
@@ -860,9 +856,9 @@
         "realm": "燃烧之刃",
         "class": "圣骑士",
         "spec": "神圣",
-        "achievement_points": 45495,
+        "achievement_points": 45505,
         "average_item_level": 335.0,
-        "mythic_score": 3982.8
+        "mythic_score": 4010.3
       },
       {
         "rank": 2,
@@ -919,9 +915,9 @@
         "name": "月影之力",
         "realm": "阿尔萨斯",
         "class": "恶魔猎手",
-        "spec": "浩劫",
-        "achievement_points": 37670,
-        "average_item_level": 313.0,
+        "spec": "复仇",
+        "achievement_points": 37700,
+        "average_item_level": 333.0,
         "mythic_score": 3599.8
       },
       {
@@ -1058,10 +1054,10 @@
   },
   "meta": {
     "source": "raider.io",
-    "sourceRows": 721,
-    "uniqueCharacters": 721,
+    "sourceRows": 720,
+    "uniqueCharacters": 720,
     "duplicatesRemoved": 0,
-    "enriched": 721,
+    "enriched": 720,
     "guild": {
       "name": "一起",
       "displayName": null,
