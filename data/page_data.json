@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-20 09:30:27",
-  "dataAsOf": "2026-12-20",
+  "lastUpdated": "2026-12-21 10:41:44",
+  "dataAsOf": "2026-12-21",
   "stats": {
     "totalMembers": 720,
     "activeMembers": 691,
@@ -571,13 +571,23 @@
         "name": "Ruling",
         "realm": "阿尔萨斯",
         "class": "圣骑士",
-        "spec": "惩戒",
+        "spec": "神圣",
         "achievement_points": 43690,
-        "average_item_level": 335.0,
+        "average_item_level": 334.0,
         "mythic_score": 3011.8
       },
       {
         "rank": 14,
+        "name": "居仔",
+        "realm": "阿尔萨斯",
+        "class": "猎人",
+        "spec": "野兽控制",
+        "achievement_points": 43160,
+        "average_item_level": 335.0,
+        "mythic_score": 2602.2
+      },
+      {
+        "rank": 15,
         "name": "丧彪小公举",
         "realm": "阿尔萨斯",
         "class": "圣骑士",
@@ -587,7 +597,7 @@
         "mythic_score": 2654.0
       },
       {
-        "rank": 15,
+        "rank": 16,
         "name": "反帝",
         "realm": "阿尔萨斯",
         "class": "战士",
@@ -595,16 +605,6 @@
         "achievement_points": 43150,
         "average_item_level": 283.0,
         "mythic_score": 0.0
-      },
-      {
-        "rank": 16,
-        "name": "居仔",
-        "realm": "阿尔萨斯",
-        "class": "猎人",
-        "spec": "野兽控制",
-        "achievement_points": 43150,
-        "average_item_level": 335.0,
-        "mythic_score": 2602.2
       },
       {
         "rank": 17,
@@ -916,8 +916,8 @@
         "realm": "阿尔萨斯",
         "class": "恶魔猎手",
         "spec": "复仇",
-        "achievement_points": 37700,
-        "average_item_level": 333.0,
+        "achievement_points": 37720,
+        "average_item_level": 313.0,
         "mythic_score": 3599.8
       },
       {
@@ -956,7 +956,7 @@
         "realm": "阿尔萨斯",
         "class": "潜行者",
         "spec": "敏锐",
-        "achievement_points": 33825,
+        "achievement_points": 33855,
         "average_item_level": 333.0,
         "mythic_score": 3513.1
       },
