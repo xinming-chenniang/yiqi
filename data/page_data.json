@@ -1,23 +1,23 @@
 {
-  "lastUpdated": "2026-12-21 10:41:44",
-  "dataAsOf": "2026-12-21",
+  "lastUpdated": "2026-12-22 10:21:16",
+  "dataAsOf": "2026-12-22",
   "stats": {
     "totalMembers": 720,
     "activeMembers": 691,
     "activeWindow": {
       "days": 30,
-      "since": "2026-11-20",
-      "latest": "2026-12-20",
+      "since": "2026-11-22",
+      "latest": "2026-12-22",
       "basis": "rio_activity",
       "label": "近 30 天活跃",
       "note": "本季有大秘境记录，或 Raider.IO 在窗口内更新过该角色",
-      "mplusActive": 81
+      "mplusActive": 82
     },
     "dataCompleteness": {
       "total": 720,
-      "complete": 699,
-      "incomplete": 21,
-      "percentage": 97.1
+      "complete": 698,
+      "incomplete": 22,
+      "percentage": 96.9
     }
   },
   "charts": {
@@ -472,7 +472,7 @@
         "realm": "阿尔萨斯",
         "class": "战士",
         "spec": "武器",
-        "achievement_points": 46645,
+        "achievement_points": 46650,
         "average_item_level": 326.0,
         "mythic_score": 0.0
       },
@@ -484,7 +484,7 @@
         "spec": "神圣",
         "achievement_points": 45505,
         "average_item_level": 335.0,
-        "mythic_score": 4010.3
+        "mythic_score": 4023.5
       },
       {
         "rank": 5,
@@ -571,9 +571,9 @@
         "name": "Ruling",
         "realm": "阿尔萨斯",
         "class": "圣骑士",
-        "spec": "神圣",
+        "spec": "惩戒",
         "achievement_points": 43690,
-        "average_item_level": 334.0,
+        "average_item_level": 335.0,
         "mythic_score": 3011.8
       },
       {
@@ -820,16 +820,6 @@
       },
       {
         "rank": 18,
-        "name": "蝴蝶杰",
-        "realm": "阿尔萨斯",
-        "class": "猎人",
-        "spec": "射击",
-        "achievement_points": 19000,
-        "average_item_level": 714.0,
-        "mythic_score": 0.0
-      },
-      {
-        "rank": 19,
         "name": "顾北清歌寒",
         "realm": "燃烧之刃",
         "class": "牧师",
@@ -839,7 +829,7 @@
         "mythic_score": 0.0
       },
       {
-        "rank": 20,
+        "rank": 19,
         "name": "死亡頌歌丶",
         "realm": "银松森林",
         "class": "死亡骑士",
@@ -847,6 +837,16 @@
         "achievement_points": 0,
         "average_item_level": 712.25,
         "mythic_score": 2740.9
+      },
+      {
+        "rank": 20,
+        "name": "文能定乾坤",
+        "realm": "斯克提斯",
+        "class": "猎人",
+        "spec": "野兽控制",
+        "achievement_points": 20275,
+        "average_item_level": 710.0,
+        "mythic_score": 0.0
       }
     ],
     "mythicScoreRanking": [
@@ -858,7 +858,7 @@
         "spec": "神圣",
         "achievement_points": 45505,
         "average_item_level": 335.0,
-        "mythic_score": 4010.3
+        "mythic_score": 4023.5
       },
       {
         "rank": 2,
@@ -917,11 +917,21 @@
         "class": "恶魔猎手",
         "spec": "复仇",
         "achievement_points": 37720,
-        "average_item_level": 313.0,
+        "average_item_level": 323.0,
         "mythic_score": 3599.8
       },
       {
         "rank": 8,
+        "name": "圆溜溜儿丶",
+        "realm": "国王之谷",
+        "class": "萨满祭司",
+        "spec": "恢复",
+        "achievement_points": 26950,
+        "average_item_level": 336.0,
+        "mythic_score": 3591.5
+      },
+      {
+        "rank": 9,
         "name": "拖拖米",
         "realm": "阿尔萨斯",
         "class": "圣骑士",
@@ -929,16 +939,6 @@
         "achievement_points": 31695,
         "average_item_level": 329.938,
         "mythic_score": 3568.5
-      },
-      {
-        "rank": 9,
-        "name": "圆溜溜儿丶",
-        "realm": "国王之谷",
-        "class": "萨满祭司",
-        "spec": "恢复",
-        "achievement_points": 26950,
-        "average_item_level": 336.0,
-        "mythic_score": 3566.3
       },
       {
         "rank": 10,
