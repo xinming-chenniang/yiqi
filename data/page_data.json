@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-23 10:06:43",
-  "dataAsOf": "2026-12-23",
+  "lastUpdated": "2026-12-24 10:29:39",
+  "dataAsOf": "2026-12-24",
   "stats": {
     "totalMembers": 720,
-    "activeMembers": 691,
+    "activeMembers": 688,
     "activeWindow": {
       "days": 30,
-      "since": "2026-11-23",
-      "latest": "2026-12-23",
+      "since": "2026-11-24",
+      "latest": "2026-12-24",
       "basis": "rio_activity",
       "label": "近 30 天活跃",
       "note": "本季有大秘境记录，或 Raider.IO 在窗口内更新过该角色",
@@ -472,7 +472,7 @@
         "realm": "阿尔萨斯",
         "class": "战士",
         "spec": "武器",
-        "achievement_points": 46660,
+        "achievement_points": 46665,
         "average_item_level": 326.0,
         "mythic_score": 0.0
       },
@@ -572,12 +572,22 @@
         "realm": "阿尔萨斯",
         "class": "圣骑士",
         "spec": "惩戒",
-        "achievement_points": 43690,
+        "achievement_points": 43725,
         "average_item_level": 335.0,
         "mythic_score": 3011.8
       },
       {
         "rank": 14,
+        "name": "丧彪小公举",
+        "realm": "阿尔萨斯",
+        "class": "圣骑士",
+        "spec": "惩戒",
+        "achievement_points": 43160,
+        "average_item_level": 335.0,
+        "mythic_score": 2654.0
+      },
+      {
+        "rank": 15,
         "name": "居仔",
         "realm": "阿尔萨斯",
         "class": "猎人",
@@ -585,16 +595,6 @@
         "achievement_points": 43160,
         "average_item_level": 335.0,
         "mythic_score": 2602.2
-      },
-      {
-        "rank": 15,
-        "name": "丧彪小公举",
-        "realm": "阿尔萨斯",
-        "class": "圣骑士",
-        "spec": "惩戒",
-        "achievement_points": 43150,
-        "average_item_level": 335.0,
-        "mythic_score": 2654.0
       },
       {
         "rank": 16,
