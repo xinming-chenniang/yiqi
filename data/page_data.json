@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-25 10:40:15",
-  "dataAsOf": "2026-12-25",
+  "lastUpdated": "2026-12-26 10:05:11",
+  "dataAsOf": "2026-12-26",
   "stats": {
-    "totalMembers": 720,
-    "activeMembers": 688,
+    "totalMembers": 719,
+    "activeMembers": 687,
     "activeWindow": {
       "days": 30,
       "since": "2026-11-25",
@@ -11,20 +11,20 @@
       "basis": "rio_activity",
       "label": "近 30 天活跃",
       "note": "本季有大秘境记录，或 Raider.IO 在窗口内更新过该角色",
-      "mplusActive": 82
+      "mplusActive": 81
     },
     "dataCompleteness": {
-      "total": 720,
+      "total": 719,
       "complete": 698,
-      "incomplete": 22,
-      "percentage": 96.9
+      "incomplete": 21,
+      "percentage": 97.1
     }
   },
   "charts": {
     "classDistribution": [
       {
         "name": "圣骑士",
-        "value": 98
+        "value": 97
       },
       {
         "name": "猎人",
@@ -78,7 +78,7 @@
     "factionDistribution": [
       {
         "name": "Horde",
-        "value": 581
+        "value": 580
       },
       {
         "name": "Alliance",
@@ -88,7 +88,7 @@
     "raceDistribution": [
       {
         "name": "血精灵",
-        "value": 211
+        "value": 210
       },
       {
         "name": "牛头人",
@@ -194,7 +194,7 @@
     "realmDistribution": [
       {
         "name": "阿尔萨斯",
-        "value": 448
+        "value": 447
       },
       {
         "name": "死亡之翼",
@@ -436,7 +436,7 @@
     "genderDistribution": [
       {
         "name": "女",
-        "value": 387
+        "value": 386
       },
       {
         "name": "男",
@@ -462,7 +462,7 @@
         "realm": "阿尔萨斯",
         "class": "牧师",
         "spec": "暗影",
-        "achievement_points": 51925,
+        "achievement_points": 51930,
         "average_item_level": 235.0,
         "mythic_score": 0.0
       },
@@ -472,12 +472,22 @@
         "realm": "阿尔萨斯",
         "class": "战士",
         "spec": "武器",
-        "achievement_points": 46675,
+        "achievement_points": 46685,
         "average_item_level": 326.0,
         "mythic_score": 0.0
       },
       {
         "rank": 4,
+        "name": "情让人伤神",
+        "realm": "燃烧之刃",
+        "class": "圣骑士",
+        "spec": "神圣",
+        "achievement_points": 45515,
+        "average_item_level": 335.0,
+        "mythic_score": 4023.5
+      },
+      {
+        "rank": 5,
         "name": "寄八只羊",
         "realm": "死亡之翼",
         "class": "死亡骑士",
@@ -487,17 +497,17 @@
         "mythic_score": 349.3
       },
       {
-        "rank": 5,
-        "name": "情让人伤神",
-        "realm": "燃烧之刃",
-        "class": "圣骑士",
-        "spec": "神圣",
+        "rank": 6,
+        "name": "小赵",
+        "realm": "血色十字军",
+        "class": "唤魔师",
+        "spec": "增辉",
         "achievement_points": 45505,
-        "average_item_level": 335.625,
-        "mythic_score": 4023.5
+        "average_item_level": 289.0,
+        "mythic_score": 0.0
       },
       {
-        "rank": 6,
+        "rank": 7,
         "name": "姬博应",
         "realm": "踏梦者",
         "class": "萨满祭司",
@@ -505,16 +515,6 @@
         "achievement_points": 45495,
         "average_item_level": 311.0,
         "mythic_score": 2910.5
-      },
-      {
-        "rank": 7,
-        "name": "小赵",
-        "realm": "血色十字军",
-        "class": "唤魔师",
-        "spec": "增辉",
-        "achievement_points": 45165,
-        "average_item_level": 290.0,
-        "mythic_score": 0.0
       },
       {
         "rank": 8,
@@ -571,9 +571,9 @@
         "name": "Ruling",
         "realm": "阿尔萨斯",
         "class": "圣骑士",
-        "spec": "神圣",
-        "achievement_points": 43725,
-        "average_item_level": 334.0,
+        "spec": "惩戒",
+        "achievement_points": 43735,
+        "average_item_level": 335.0,
         "mythic_score": 3011.8
       },
       {
@@ -582,12 +582,22 @@
         "realm": "阿尔萨斯",
         "class": "圣骑士",
         "spec": "惩戒",
-        "achievement_points": 43160,
+        "achievement_points": 43170,
         "average_item_level": 335.0,
         "mythic_score": 2654.0
       },
       {
         "rank": 15,
+        "name": "居仔",
+        "realm": "阿尔萨斯",
+        "class": "猎人",
+        "spec": "野兽控制",
+        "achievement_points": 43170,
+        "average_item_level": 335.0,
+        "mythic_score": 2602.2
+      },
+      {
+        "rank": 16,
         "name": "反帝",
         "realm": "阿尔萨斯",
         "class": "战士",
@@ -595,16 +605,6 @@
         "achievement_points": 43160,
         "average_item_level": 283.0,
         "mythic_score": 0.0
-      },
-      {
-        "rank": 16,
-        "name": "居仔",
-        "realm": "阿尔萨斯",
-        "class": "猎人",
-        "spec": "野兽控制",
-        "achievement_points": 43160,
-        "average_item_level": 335.0,
-        "mythic_score": 2602.2
       },
       {
         "rank": 17,
@@ -856,8 +856,8 @@
         "realm": "燃烧之刃",
         "class": "圣骑士",
         "spec": "神圣",
-        "achievement_points": 45505,
-        "average_item_level": 335.625,
+        "achievement_points": 45515,
+        "average_item_level": 335.0,
         "mythic_score": 4023.5
       },
       {
@@ -1054,10 +1054,10 @@
   },
   "meta": {
     "source": "raider.io",
-    "sourceRows": 720,
-    "uniqueCharacters": 720,
+    "sourceRows": 719,
+    "uniqueCharacters": 719,
     "duplicatesRemoved": 0,
-    "enriched": 720,
+    "enriched": 719,
     "guild": {
       "name": "一起",
       "displayName": null,
