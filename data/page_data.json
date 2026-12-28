@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-27 10:22:42",
-  "dataAsOf": "2026-12-27",
+  "lastUpdated": "2026-12-28 11:36:54",
+  "dataAsOf": "2026-12-28",
   "stats": {
     "totalMembers": 719,
     "activeMembers": 687,
     "activeWindow": {
       "days": 30,
-      "since": "2026-11-26",
-      "latest": "2026-12-26",
+      "since": "2026-11-27",
+      "latest": "2026-12-27",
       "basis": "rio_activity",
       "label": "近 30 天活跃",
       "note": "本季有大秘境记录，或 Raider.IO 在窗口内更新过该角色",
@@ -518,6 +518,16 @@
       },
       {
         "rank": 8,
+        "name": "粉红色小学",
+        "realm": "瓦里安",
+        "class": "牧师",
+        "spec": "神圣",
+        "achievement_points": 45515,
+        "average_item_level": 160.0,
+        "mythic_score": 0.0
+      },
+      {
+        "rank": 9,
         "name": "寄八只羊",
         "realm": "阿莱克斯塔萨",
         "class": "术士",
@@ -527,7 +537,7 @@
         "mythic_score": 3451.9
       },
       {
-        "rank": 9,
+        "rank": 10,
         "name": "Xiangrinideb",
         "realm": "血色十字军",
         "class": "德鲁伊",
@@ -537,23 +547,13 @@
         "mythic_score": 0.0
       },
       {
-        "rank": 10,
+        "rank": 11,
         "name": "情爱里无智者",
         "realm": "死亡之翼",
         "class": "猎人",
         "spec": "野兽控制",
         "achievement_points": 44610,
         "average_item_level": 97.0,
-        "mythic_score": 0.0
-      },
-      {
-        "rank": 11,
-        "name": "粉红色小学",
-        "realm": "瓦里安",
-        "class": "牧师",
-        "spec": "暗影",
-        "achievement_points": 44610,
-        "average_item_level": 160.0,
         "mythic_score": 0.0
       },
       {
@@ -598,6 +598,16 @@
       },
       {
         "rank": 16,
+        "name": "污丫",
+        "realm": "阿尔萨斯",
+        "class": "恶魔猎手",
+        "spec": "浩劫",
+        "achievement_points": 43170,
+        "average_item_level": 288.0,
+        "mythic_score": 0.0
+      },
+      {
+        "rank": 17,
         "name": "反帝",
         "realm": "阿尔萨斯",
         "class": "战士",
@@ -607,7 +617,7 @@
         "mythic_score": 0.0
       },
       {
-        "rank": 17,
+        "rank": 18,
         "name": "德丫",
         "realm": "死亡之翼",
         "class": "德鲁伊",
@@ -617,7 +627,7 @@
         "mythic_score": 0.0
       },
       {
-        "rank": 18,
+        "rank": 19,
         "name": "米路西",
         "realm": "阿尔萨斯",
         "class": "死亡骑士",
@@ -627,23 +637,13 @@
         "mythic_score": 0.0
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "弑丫",
         "realm": "阿尔萨斯",
         "class": "潜行者",
         "spec": "狂徒",
         "achievement_points": 43150,
         "average_item_level": 276.0,
-        "mythic_score": 0.0
-      },
-      {
-        "rank": 20,
-        "name": "污丫",
-        "realm": "阿尔萨斯",
-        "class": "恶魔猎手",
-        "spec": "浩劫",
-        "achievement_points": 43150,
-        "average_item_level": 288.0,
         "mythic_score": 0.0
       }
     ],
@@ -1046,7 +1046,7 @@
         "realm": "祖达克",
         "class": "圣骑士",
         "spec": "防护",
-        "achievement_points": 24165,
+        "achievement_points": 24175,
         "average_item_level": 335.0,
         "mythic_score": 3233.9
       }
