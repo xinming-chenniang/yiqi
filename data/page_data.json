@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-28 11:36:54",
-  "dataAsOf": "2026-12-28",
+  "lastUpdated": "2026-12-29 11:07:02",
+  "dataAsOf": "2026-12-29",
   "stats": {
     "totalMembers": 719,
-    "activeMembers": 687,
+    "activeMembers": 683,
     "activeWindow": {
       "days": 30,
-      "since": "2026-11-27",
-      "latest": "2026-12-27",
+      "since": "2026-11-29",
+      "latest": "2026-12-29",
       "basis": "rio_activity",
       "label": "近 30 天活跃",
       "note": "本季有大秘境记录，或 Raider.IO 在窗口内更新过该角色",
@@ -15,9 +15,9 @@
     },
     "dataCompleteness": {
       "total": 719,
-      "complete": 698,
-      "incomplete": 21,
-      "percentage": 97.1
+      "complete": 691,
+      "incomplete": 28,
+      "percentage": 96.1
     }
   },
   "charts": {
@@ -582,7 +582,7 @@
         "realm": "阿尔萨斯",
         "class": "圣骑士",
         "spec": "惩戒",
-        "achievement_points": 43170,
+        "achievement_points": 43190,
         "average_item_level": 335.0,
         "mythic_score": 2654.0
       },
@@ -592,7 +592,7 @@
         "realm": "阿尔萨斯",
         "class": "猎人",
         "spec": "野兽控制",
-        "achievement_points": 43170,
+        "achievement_points": 43190,
         "average_item_level": 335.0,
         "mythic_score": 2602.2
       },
@@ -1057,7 +1057,7 @@
     "sourceRows": 719,
     "uniqueCharacters": 719,
     "duplicatesRemoved": 0,
-    "enriched": 719,
+    "enriched": 712,
     "guild": {
       "name": "一起",
       "displayName": null,
