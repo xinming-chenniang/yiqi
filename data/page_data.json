@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-29 11:07:02",
-  "dataAsOf": "2026-12-29",
+  "lastUpdated": "2026-12-30 10:54:15",
+  "dataAsOf": "2026-12-30",
   "stats": {
     "totalMembers": 719,
     "activeMembers": 683,
@@ -472,7 +472,7 @@
         "realm": "阿尔萨斯",
         "class": "战士",
         "spec": "武器",
-        "achievement_points": 46685,
+        "achievement_points": 46695,
         "average_item_level": 326.0,
         "mythic_score": 0.0
       },
