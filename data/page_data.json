@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-30 10:54:15",
-  "dataAsOf": "2026-12-30",
+  "lastUpdated": "2026-12-31 11:04:17",
+  "dataAsOf": "2026-12-31",
   "stats": {
     "totalMembers": 719,
-    "activeMembers": 683,
+    "activeMembers": 680,
     "activeWindow": {
       "days": 30,
-      "since": "2026-11-29",
-      "latest": "2026-12-29",
+      "since": "2026-12-01",
+      "latest": "2026-12-31",
       "basis": "rio_activity",
       "label": "近 30 天活跃",
       "note": "本季有大秘境记录，或 Raider.IO 在窗口内更新过该角色",
@@ -15,9 +15,9 @@
     },
     "dataCompleteness": {
       "total": 719,
-      "complete": 691,
-      "incomplete": 28,
-      "percentage": 96.1
+      "complete": 698,
+      "incomplete": 21,
+      "percentage": 97.1
     }
   },
   "charts": {
@@ -436,11 +436,11 @@
     "genderDistribution": [
       {
         "name": "女",
-        "value": 386
+        "value": 385
       },
       {
         "name": "男",
-        "value": 333
+        "value": 334
       }
     ]
   },
@@ -598,6 +598,16 @@
       },
       {
         "rank": 16,
+        "name": "德丫",
+        "realm": "死亡之翼",
+        "class": "德鲁伊",
+        "spec": "守护",
+        "achievement_points": 43190,
+        "average_item_level": 297.0,
+        "mythic_score": 0.0
+      },
+      {
+        "rank": 17,
         "name": "污丫",
         "realm": "阿尔萨斯",
         "class": "恶魔猎手",
@@ -607,23 +617,13 @@
         "mythic_score": 0.0
       },
       {
-        "rank": 17,
+        "rank": 18,
         "name": "反帝",
         "realm": "阿尔萨斯",
         "class": "战士",
         "spec": "狂怒",
         "achievement_points": 43160,
         "average_item_level": 283.0,
-        "mythic_score": 0.0
-      },
-      {
-        "rank": 18,
-        "name": "德丫",
-        "realm": "死亡之翼",
-        "class": "德鲁伊",
-        "spec": "守护",
-        "achievement_points": 43160,
-        "average_item_level": 296.0,
         "mythic_score": 0.0
       },
       {
@@ -916,8 +916,8 @@
         "realm": "阿尔萨斯",
         "class": "恶魔猎手",
         "spec": "复仇",
-        "achievement_points": 37740,
-        "average_item_level": 333.0,
+        "achievement_points": 37745,
+        "average_item_level": 323.0,
         "mythic_score": 3599.8
       },
       {
@@ -1057,7 +1057,7 @@
     "sourceRows": 719,
     "uniqueCharacters": 719,
     "duplicatesRemoved": 0,
-    "enriched": 712,
+    "enriched": 719,
     "guild": {
       "name": "一起",
       "displayName": null,
