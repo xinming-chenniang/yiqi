@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-31 11:04:17",
-  "dataAsOf": "2026-12-31",
+  "lastUpdated": "2027-01-01 11:13:29",
+  "dataAsOf": "2027-01-01",
   "stats": {
     "totalMembers": 719,
     "activeMembers": 680,
@@ -15,9 +15,9 @@
     },
     "dataCompleteness": {
       "total": 719,
-      "complete": 698,
-      "incomplete": 21,
-      "percentage": 97.1
+      "complete": 694,
+      "incomplete": 25,
+      "percentage": 96.5
     }
   },
   "charts": {
@@ -462,8 +462,8 @@
         "realm": "阿尔萨斯",
         "class": "牧师",
         "spec": "暗影",
-        "achievement_points": 51930,
-        "average_item_level": 235.0,
+        "achievement_points": 51950,
+        "average_item_level": 242.0,
         "mythic_score": 0.0
       },
       {
@@ -1057,7 +1057,7 @@
     "sourceRows": 719,
     "uniqueCharacters": 719,
     "duplicatesRemoved": 0,
-    "enriched": 719,
+    "enriched": 715,
     "guild": {
       "name": "一起",
       "displayName": null,
